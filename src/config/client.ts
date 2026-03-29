@@ -45,12 +45,12 @@ export const client = {
     { before: "/images/drive-before.jpg", after: "/images/drive-after.jpg", label: "Driveway" },
   ] as { before: string; after: string; label: string }[],
   reviews: [
-    { name: "Sarah M.", rating: 5, text: "Absolutely fantastic work. Professional from start to finish. Couldn't recommend more highly.", date: "2 weeks ago", badge: "Local Guide" },
-    { name: "James T.", rating: 5, text: "Brilliant job. They understood exactly what we wanted and delivered beyond expectations.", date: "1 month ago" },
-    { name: "Karen D.", rating: 5, text: "Best in the area. Transformed our garden into something we're genuinely proud of.", date: "3 weeks ago", badge: "Local Guide" },
-    { name: "David R.", rating: 5, text: "From consultation to completion, everything was handled professionally. Fair pricing throughout.", date: "2 months ago" },
-    { name: "Emma W.", rating: 5, text: "Beautiful results. They delivered exactly what we asked for with a stunning finish.", date: "1 month ago" },
-    { name: "Paul H.", rating: 5, text: "Outstanding quality. Neighbours keep stopping to compliment the work. Highly recommended.", date: "3 weeks ago", badge: "Local Guide" },
+    { name: "Andrew Strange", rating: 5, text: "Excellent job done by Luxury Lawns. Friendly, approach and great communication. I would recommend them for future work. Thanks Andy.", date: "a day ago" },
+    { name: "Colin White", rating: 5, text: "Very pleased with the new lawn Callum and Finn installed for me this morning. I highly recommend Luxury Lawns to anyone wanting to install artificial grass.", date: "a week ago" },
+    { name: "Phil Gobey", rating: 5, text: "It’s difficult to know where to start, as every element of the service provided by Ross and the team was absolutely 1st class. From an initial enquiry, Ross replied instantly. Additional information was provided by myself to aid the enquiry, after which, Ross submitted the quote within the hour. The quote was detailed and after a quick call with Ross to align on the details, an installation date was set. Ross and the team arrived, talked me through the process and the work began. After 7hrs, we had gone from an eyesore of a grassed area, to one that that was pleasing to the eye ! I cannot thank Ross and the team enough, as the whole process from start to finish was an absolute pleasure. Superb communication and excellent workmanship, so if any prospective clients are considering having artificial turf laid, then don’t hesitate, just speak to Ross and the results will speak for themselves. Highly, highly, recommended 👍", date: "2 weeks ago" },
+    { name: "Dave Willetts", rating: 5, text: "Luxury lawns won’t let you down they were a pure joy to have on our property all the lads were very professional and very friendly, they did a perfect job thanks to all . Highly recommended", date: "a month ago" },
+    { name: "Adam Titmus", rating: 5, text: "Have had Luxury Lawns do two gardens for me now and both times have been incredibly impressed with the quality they deliver.  Guys were great when doing the work, listened to what I was looking for and made some great designs and suggestions.  Highly recommend and will continue to use them.", date: "a month ago" },
+    { name: "Jean Baines", rating: 5, text: "Very good service from this company. The work was done quickly and efficiently, and the end result looks great. I Would recommend Luxury Lawns to any one who is thinking of having artificial grass laid. The guys were friendly and hard working.", date: "2 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
   seo: {
     title: "Luxury Lawns | Professional Lawn Care in Gloucester",
